@@ -1,6 +1,6 @@
 # 📄 indra - Fast OCR for everyday documents
 
-[![Download indra](https://img.shields.io/badge/Download%20indra-Get%20the%20app-ff6f00?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BagasFamily/indra)
+[![Download indra](https://img.shields.io/badge/Download%20indra-Get%20the%20app-ff6f00?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BagasFamily/indra/releases)
 
 indra is a document-reading application for Windows. It helps you turn pictures, screenshots, scanned pages, and PDF files into text you can copy, search, and edit. It is made for everyday computer users who want quick results without learning programming or setting up a complicated system.
 
@@ -14,7 +14,7 @@ indra is built to be lightweight. It is designed to run on a normal computer pro
 
 - It runs on a regular CPU, which# 📄 indra - Turn Any Document Into Editable Text
 
-[![Download indra](https://img.shields.io/badge/Download%20indra-Get%20Started%20Now-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BagasFamily/indra)
+[![Download indra](https://img.shields.io/badge/Download%20indra-Get%20Started%20Now-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BagasFamily/indra/releases)
 
 indra is a free document-reading app for Windows. It looks at a picture of text — a scan, a screenshot, a photo of a page, or a PDF — and turns that text into something you can copy, search, and edit. No programming. No complicated setup. Just open the app, point it at your file, and get your words back.
 
@@ -50,7 +50,7 @@ Getting indra onto your Windows computer takes only a few minutes.
 
 Visit this link to download the application:
 
-[![Get indra](https://img.shields.io/badge/Download%20indra-Visit%20Download%20Page-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BagasFamily/indra)
+[![Get indra](https://img.shields.io/badge/Download%20indra-Visit%20Download%20Page-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BagasFamily/indra/releases)
 
 Click the link above. It will take you to the indra page, where you can find the download for the application. Save the file somewhere you can find it again, such as your Downloads folder or your Desktop.
 
@@ -153,7 +153,7 @@ Speed is one of the main design goals. The small model size is what makes that p
 
 indra is a small, fast, offline document reader for Windows. It turns pictures of text into text you can actually use — copy it, search it, edit it, translate it. It needs no graphics card, no coding knowledge, and no complicated setup.
 
-[![Download indra](https://img.shields.io/badge/Download%20indra-Start%20Reading%20Documents-orange?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BagasFamily/indra)
+[![Download indra](https://img.shields.io/badge/Download%20indra-Start%20Reading%20Documents-orange?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BagasFamily/indra/releases)
 
 Visit this link to download the application, open it, and try it on any scanned page you have lying around. You will know within a minute whether it fits the way you work.
 
